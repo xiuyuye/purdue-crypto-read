@@ -180,7 +180,7 @@ The goal is to foster a collaborative learning environment where participants ca
   </tbody>
   <!-- -->
   <!-- -->
-  <tbody>
+  <!-- <tbody>
     <tr>
       <td>Dec 4th</td>
       <td>
@@ -189,7 +189,7 @@ The goal is to foster a collaborative learning environment where participants ca
         Resources: <b>[TBD<a href=""></a>]</b></td>
       <td><a href="https://www.cs.purdue.edu/homes/akate/">Aniket Kate</a></td>
     </tr>
-  </tbody>
+  </tbody> -->
   <!-- -->
   <!-- -->
   <tbody>
